@@ -1,4 +1,8 @@
-Below is a code sample that illustrates usage of all interface members. There are two specializations of the bidirectional map: `BidirectionalMap` which uses `std::map` internally and `BidirectionalUnorderedMap` which uses `std::unordered_map` internally. Interface for both specializations is the same, but `BidirectionalUnorderedMap` is generally faster. To use classes, simply include `BidirectionalMap.h` header. Classes are defined im `MapSpecial` namespace.
+Below is a code sample that illustrates usage of all interface members. There are two specializations of the bidirectional map: `BidirectionalMap` which uses `std::map` internally and `BidirectionalUnorderedMap` which uses `std::unordered_map` internally. Interface for both specializations is the same, but `BidirectionalUnorderedMap` is generally faster. 
+
+You may find more detailed specification of methods by looking at unit tests which (hopefully) cover all functionality.
+
+To use classes, simply include `BidirectionalMap.h` header. Classes are defined in `MapSpecial` namespace.
 
 	#include "BidirectionalMap.h"
 
