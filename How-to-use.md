@@ -1,6 +1,6 @@
 Below is a code sample that illustrates usage of all interface members. There are two specializations of the bidirectional map: `BidirectionalMap` which uses `std::map` internally and `BidirectionalUnorderedMap` which uses `std::unordered_map` internally. Interface for both specializations is the same, but `BidirectionalUnorderedMap` is generally faster.
 
-	BidirectionalUnorderedMap<int, std::string> bum;
+	BidirectionalUnorderedMap<int, std::string> bum; // creates map of int-string pairs
 
 	bum.Insert(1, "Dora"); // insert a new pair
 	bum.Insert(2, "Matej"); // insert a new pair
