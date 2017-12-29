@@ -27,3 +27,4 @@ Below is a code sample that illustrates usage of all interface members. There ar
 
 	bum.Clear(); // clear the container
 
+**Note:** operator `[]` will throw `std::out_of_range exception` if corresponding pair doesn't exist.
